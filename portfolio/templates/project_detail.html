@@ -1,0 +1,14 @@
+{% extends "base.html" %}
+{% block title %}{{ project.title }} - My Portfolio{% endblock %}
+
+{% block content %}
+<h1 class="text-2xl font-bold">{{ project.title }}</h1>
+<img src="{{ project.image.url }}" alt="{{ project.title }}" class="w-full h-64 object-cover rounded">
+<p class="mt-4">{{ project.description }}</p>
+{% if project.github_link %}
+    <a href="{{ project.github_link }}" class="text-blue-500">GitHub Repo</a>
+{% endif %}
+{% if project.live_demo %}
+    <a href="{{ project.live_demo }}" class="text-green-500 ml-4">Live Demo</a>
+{% endif %}
+{% endblock %}

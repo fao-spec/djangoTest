@@ -1,0 +1,61 @@
+/* Default (Light Mode) */
+:root {
+    --bg-color: #ffffff;
+    --text-color: #000000;
+    --card-bg: #f8f8f8;
+    --nav-bg: #f0f0f0;
+    --btn-bg: #007bff;
+    --btn-text: #ffffff;
+}
+
+/* Dark Mode */
+.dark-mode, .dark-mode * {
+    --bg-color: #121212 !important;
+    --text-color: #ffffff !important;
+    --card-bg: #1e1e1e !important;
+    --nav-bg: #1a1a1a !important;
+    --btn-bg: #444 !important;
+    --btn-text: #ffffff !important;
+}
+
+/* Apply to Everything */
+html, body {
+    background-color: var(--bg-color) !important;
+    color: var(--text-color) !important;
+    transition: background-color 0.5s, color 0.5s;
+}
+
+a{
+    color: var(--text-color) !important;
+    transition: background-color 0.5s, color 0.5s;
+}
+
+/* Navbar */
+nav {
+    background-color: var(--nav-bg) !important;
+}
+
+/* Project Cards */
+.project-card {
+    background-color: var(--card-bg) !important;
+}
+
+/* Buttons */
+button {
+    background-color: var(--btn-bg) !important;
+    color: var(--btn-text) !important;
+}
+
+/* Button animation */
+#dark-mode-toggle {
+    transition: background-color 0.3s, transform 0.3s;
+}
+#dark-mode-toggle:active {
+    transform: scale(0.9);
+}
+
+/* Icon animation */
+#toggle-icon {
+    display: inline-block;
+    transition: transform 0.3s ease-in-out;
+}
